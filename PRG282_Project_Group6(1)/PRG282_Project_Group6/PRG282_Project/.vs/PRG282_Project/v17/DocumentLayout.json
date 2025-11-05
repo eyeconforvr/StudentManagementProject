@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|c:\\users\\vuyo mhlanga\\downloads\\prg282_project_group6_final\\prg282_project_group6(1)\\prg282_project_group6\\prg282_project\\businesslogiclayer\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:businesslogiclayer\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\presentationlayer\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:presentationlayer\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\presentationlayer\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:presentationlayer\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\datalayer\\studentmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:datalayer\\studentmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\businesslogiclayer\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:businesslogiclayer\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\presentationlayer\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:presentationlayer\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\presentationlayer\\moduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:presentationlayer\\moduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\presentationlayer\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:presentationlayer\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\presentationlayer\\moduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:presentationlayer\\moduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\datalayer\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:datalayer\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\datalayer\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:datalayer\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDB3BB8-47F0-4243-A8E1-CEED74D353D1}|PRG282_Project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\StudentForm.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\StudentForm.cs",
+              "RelativeToolTip": "PresentationLayer\\StudentForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:36.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ModuleForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\ModuleForm.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\ModuleForm.cs",
+              "ToolTip": "C:\\Users\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\ModuleForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\ModuleForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:36.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentModule.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\DataLayer\\StudentModule.cs",
+              "RelativeDocumentMoniker": "DataLayer\\StudentModule.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\DataLayer\\StudentModule.cs",
+              "RelativeToolTip": "DataLayer\\StudentModule.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:55:36.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Module.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\DataLayer\\Module.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Module.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\DataLayer\\Module.cs",
+              "RelativeToolTip": "DataLayer\\Module.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:55:36.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\BusinessLogicLayer\\DataHandler.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\DataHandler.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\BusinessLogicLayer\\DataHandler.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\DataHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:55:36.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ModuleForm.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\ModuleForm.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\ModuleForm.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\ModuleForm.cs",
+              "RelativeToolTip": "PresentationLayer\\ModuleForm.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAA9wCAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:37.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterUser.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\RegisterUser.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\RegisterUser.cs",
+              "RelativeToolTip": "PresentationLayer\\RegisterUser.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAADwvxoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:37.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAkwDgAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:37.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\BusinessLogicLayer\\Login.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Login.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\BusinessLogicLayer\\Login.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Login.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABwAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:55:37.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\StudentForm.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\StudentForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:37.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:37.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\RegisterUser.cs",
+              "ToolTip": "C:\\Users\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\RegisterUser.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\vuyoe\\Downloads\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\PresentationLayer\\RegisterUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-05T18:55:37.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\DataLayer\\Student.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Student.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\DataLayer\\Student.cs",
+              "RelativeToolTip": "DataLayer\\Student.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwCUAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:55:37.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Vuyo Mhlanga\\Downloads\\PRG282_Project_Group6_Final\\PRG282_Project_Group6(1)\\PRG282_Project_Group6\\PRG282_Project\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:55:37.24Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
